@@ -1,0 +1,46 @@
+body{
+background-image: url(https://images.pexels.com/photos/29292797/pexels-photo-29292797.jpeg);
+background-size: cover;
+}
+form{
+    background-color: rgba(255, 255, 255, 0.527);
+    width: 300px;
+    padding: 10px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 0 5px 5px black;
+    margin: 100px auto;
+    box-shadow: 0 0 40px 1px white;
+}
+input{
+    width: 98%;
+    height: 30px;
+    margin-top: 10px;
+    border: none;
+    background-color: transparent;
+    outline: none;
+    border-bottom: 1px solid black;
+}
+#male,#female{
+    height: 17px;
+}
+
+#btn{
+    background-color: rgba(0, 0, 0, 0.347);
+    width: 100px;
+    border: none;
+    color: white;
+    box-shadow: 0 0 10px 1px black;
+    
+}
+
+a{
+    /* text-decoration: none; */
+    color: black;
+}
+
+a:hover{
+    background-color: rgba(255, 255, 255, 0.336);
+    color: black;
+    
+}
